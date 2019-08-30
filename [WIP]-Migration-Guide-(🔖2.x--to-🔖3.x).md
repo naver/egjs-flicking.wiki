@@ -99,3 +99,11 @@ flicking.getCurrentPanel().focus(300);
 
 #### restore
 - ❌Deprecated. You should use [moveEnd](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#event:moveEnd) event instead.
+
+## Plugins
+All plugins are now in [a separate repository](https://github.com/naver/egjs-flicking-plugins).
+You can follow the instruction in that repository to use plugins for Flicking.
+Now you have to call `addPlugins` or `removePlugins` to add/remove plugins.
+```js
+flicking.addPlugins(new eg.Flicking.plugins.Parallax("img", 4));
+```

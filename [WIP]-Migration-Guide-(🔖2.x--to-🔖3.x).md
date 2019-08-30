@@ -1,1 +1,101 @@
-...
+# Migration Guide from version 2.x
+This document explains how to migrate your Flicking from v2.x to v3.x
+
+## Options
+#### hwAccelerable
+- ❌Deprecated
+
+#### prefix
+- Changed name to `classPrefix`
+
+#### previewPadding
+TODO: 
+
+#### thresholdAngle
+- Unlike in 2.x, this option is for restricting the angle of user input.
+
+#### adaptiveHeight
+- Changed name to `adaptive`, as it can now set adaptive width for vertical Flicking.
+
+#### useTranslate
+- ❌Deprecated
+
+## Static constants
+#### DIRECTION_*
+- All direction related static constants are removed. Instead, you can use static constant DIRECTION which offers PREV and NEXT.
+
+## Member variables
+#### plugins
+- ❌Deprecated, use [addPlugins](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#addPlugins) and [removePlugins](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#removePlugins) instead.
+
+## Methods
+#### getElement, getAllElements
+- Deprecated. You can use [getElement](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#.FlickingPanel) method from FlickingPanel instance instead.
+```js
+// getElement
+flicking.getPanel(index).getElement();
+
+// getAllElements
+flicking.getAllPanels().map(panel => panel.getElement());
+```
+
+#### getNextElement, getNextIndex
+- ❌Deprecated. You can use [next](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#.FlickingPanel) method from FlickingPanel instance instead.
+```js
+const nextPanel = flicking.getPanel(index).next();
+// getNextIndex
+const nextIndex = nextPanel ? nextPanel.getIndex() : -1;
+// getNextElement
+const nextElement = nextPanel ? nextPanel.getElement() : null;
+```
+
+#### getPrevElement, getPrevIndex
+- ❌Deprecated. You can use [prev](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#.FlickingPanel) method from FlickingPanel instance instead.
+```js
+const prevPanel = flicking.getPanel(index).prev();
+// getPrevIndex
+const prevIndex = prevPanel ? prevPanel.getIndex() : -1;
+// getPrevElement
+const prevElement = prevPanel ? prevPanel.getElement() : null;
+```
+
+#### plugin
+- ❌Deprecated. You can use [addPlugins](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#addPlugins) instead.
+
+#### restore
+- ❌Deprecated. You can use [getCurrentPanel](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#getCurrentPanel) with [focus](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#.FlickingPanel) instead.
+
+```js
+// Same to restore()
+flicking.getCurrentPanel().focus(300);
+```
+
+## Events
+#### beforeFlickStart
+- ❌Deprecated. You should use both [change](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#event:change) and [restore](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#event:restore) event instead.
+
+#### beforeRestore
+- Changed name to [restore](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#event:restore).
+  - parameter `eventType` changed the name to `type`.
+  - parameter `no` changed the name to `index`.
+  - parameter `depaPos` and `destPos` is ❌deprecated. You can use `axesEvent` parameter instead.
+  - parameter `direction`'s value is now either "prev" or "next".
+    - "prev" is same to `eg.Flicking.DIRECTION.PREV`, "next" is same to `eg.Flicking.DIRECTION.NEXT`.
+
+#### flick
+- Changed name to [move](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#event:move).
+  - parameter `eventType` changed the name to `type`.
+  - parameter `no` changed the name to `index`.
+  - parameter `pos` and `distance` is ❌deprecated. You can use `axesEvent` parameter instead.
+  - parameter `direction`'s value is now either "prev" or "next".
+    - "prev" is same to `eg.Flicking.DIRECTION.PREV`, "next" is same to `eg.Flicking.DIRECTION.NEXT`.
+
+#### flickEnd
+- Changed name to [moveEnd](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#event:moveEnd).
+  - parameter `eventType` changed the name to `type`.
+  - parameter `no` changed the name to `index`.
+  - parameter `direction`'s value is now either "prev" or "next".
+    - "prev" is same to `eg.Flicking.DIRECTION.PREV`, "next" is same to `eg.Flicking.DIRECTION.NEXT`.
+
+#### restore
+- ❌Deprecated. You should use [moveEnd](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#event:moveEnd) event instead.

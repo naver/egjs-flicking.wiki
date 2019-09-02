@@ -1,5 +1,15 @@
-# Migration Guide from version 2.x
+# Migration Guide from version v2.x
 This document explains how to migrate your Flicking from v2.x to v3.x
+
+## General
+- Panel width is not dependent on wrapper size in v3.x, so you have to set `width: 100%` manually.
+```css
+.eg-flick-panel {
+  width: 100%;
+}
+```
+- `.eg-flick-container` no longer exists, replaced by `.eg-flick-viewport` and `.eg-flick-camera`
+
 
 ## Options
 #### hwAccelerable
@@ -9,7 +19,22 @@ This document explains how to migrate your Flicking from v2.x to v3.x
 - Changed name to `classPrefix`
 
 #### previewPadding
-TODO: 
+- ❌Deprecated, but you can achieve same UI with a few CSS and `overflow` option.
+
+To achieve the same effect of `previewPadding: [80, 80]`, first in Flicking wrapper
+```css
+#flick {
+  padding-left: 80px;
+  padding-right: 80px;
+  overflow: hidden;
+}
+```
+Then give flicking an option `overflow: true`.
+```js
+new eg.Flicking("#flick", {
+  overflow: true;
+});
+```
 
 #### thresholdAngle
 - Unlike in 2.x, this option is for restricting the angle of user input.
@@ -22,7 +47,7 @@ TODO:
 
 ## Static constants
 #### DIRECTION_*
-- All direction related static constants are removed. Instead, you can use static constant DIRECTION which offers PREV and NEXT.
+- All direction related static constants is removed. Instead, you can use static constant DIRECTION which offers PREV and NEXT.
 
 ## Member variables
 #### plugins

@@ -96,8 +96,12 @@ flicking.getCurrentPanel().focus(300);
 ```
 
 ## Events
+The event flow has significantly changed. Check the below diagram & instructions for details.
+![Event flow](https://user-images.githubusercontent.com/26213435/64147175-73ff4b00-ce5a-11e9-8124-46995ce29a2f.png)
+
+
 #### beforeFlickStart
-- ❌Deprecated. You should use both [change](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#event:change) and [restore](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#event:restore) event instead.
+- ❌Deprecated. You should use [change](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#event:change) event instead.
 
 #### beforeRestore
 - Changed name to [restore](https://naver.github.io/egjs-flicking/release/latest/doc/eg.Flicking.html#event:restore).

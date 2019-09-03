@@ -13,7 +13,7 @@ This document explains how to migrate your Flicking from v2.x to v3.x
 
 ## Options
 #### hwAccelerable
-- ❌Deprecated
+- ❌Deprecated. As Flicking won't support for Android 2.x anymore, hwAccelerable check is done automatically.
 
 #### prefix
 - Changed name to `classPrefix`

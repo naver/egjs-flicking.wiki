@@ -97,7 +97,7 @@ flicking.getCurrentPanel().focus(300);
 
 ## Events
 The event flow has significantly changed. Check the below diagram & instructions for details.
-![Event flow](https://user-images.githubusercontent.com/26213435/64147175-73ff4b00-ce5a-11e9-8124-46995ce29a2f.png)
+![Event flow](https://user-images.githubusercontent.com/26213435/64153571-1d017200-ce6a-11e9-8961-d4add88d707c.png)
 
 
 #### beforeFlickStart

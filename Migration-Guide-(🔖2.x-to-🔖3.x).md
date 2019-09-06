@@ -49,6 +49,8 @@ new eg.Flicking("#flick", {
 });
 ```
 
+Also, there's a [demo](https://codepen.io/woodneck/pen/wvwpyeK) for this option.
+
 #### thresholdAngle
 - Unlike in 2.x, this option is for restricting the angle of user input.
 

@@ -114,6 +114,18 @@ flicking.getCurrentPanel().focus(300);
 The event flow has significantly changed. Check the below diagram & instructions for details.
 ![Event flow](https://user-images.githubusercontent.com/26213435/64153571-1d017200-ce6a-11e9-8961-d4add88d707c.png)
 
+||2.x|3.x|
+|---|:---:|:---:|
+|When user input started|-|holdStart|
+|When user input ended|-|holdEnd|
+|Before first move event|-|moveStart|
+|When Flicking moves|flick|move|
+|When animation ends|flickEnd|moveEnd|
+|Before animation start|beforeFlickStart|-(change event is triggered on same timing)|
+|Before changing panel|-|change|
+|Before restore|beforeRestore|restore|
+
+
 Also, you can check the [events](https://naver.github.io/egjs-flicking/features/events.html) demo to see how it actually works.
 
 #### beforeFlickStart

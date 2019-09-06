@@ -1,7 +1,7 @@
 # Migration Guide from version v2.x
 This document explains how to migrate your Flicking from v2.x to v3.x
 
-## General
+## HTML Structure
 - Panel width is not dependent on wrapper size in v3.x, so you have to set `width: 100%` manually.
 ```css
 .eg-flick-panel {
@@ -9,6 +9,19 @@ This document explains how to migrate your Flicking from v2.x to v3.x
 }
 ```
 - `.eg-flick-container` no longer exists, replaced by `.eg-flick-viewport` and `.eg-flick-camera`
+```html
+<!--2.x-->
+<div id="flick">
+  <div class="eg-flick-container">...</div>
+</div>
+
+<!--3.x-->
+<div id="flick">
+  <div class="eg-flick-viewport">
+    <div class="eg-flick-camera">...</div>
+  </div>
+</div>
+```
 
 
 ## Options

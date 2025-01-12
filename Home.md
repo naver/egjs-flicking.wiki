@@ -1,6 +1,6 @@
 Welcome to the egjs-flicking wiki!
 
-### Docs
+### Documentations
 - [Naming Rules](https://github.com/naver/egjs/wiki/Naming-rules)
 - [Commit Log Guidelines](https://github.com/naver/egjs/wiki/Commit-Log-Guidelines)
 - [Applying renderOnlyVisible option on ngx flicking](https://github.com/naver/egjs-flicking/wiki/Applying-renderOnlyVisible-option-on-ngx-flicking)

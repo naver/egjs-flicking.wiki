@@ -196,4 +196,11 @@ flicking.addPlugins(arrow, autoplay);
 - test/unit 경로에 기존의 유닛 테스트들이 존재합니다.
 - 플러그인의 경우 플러그인 레파지토리에 유닛 테스트들이 존재합니다.
 
+### **여기서부터 시작해보세요**
+- `Flicking.ts` 는 컴포넌트의 진입 지점입니다.
+- 사용자가 Flicking 인스턴스를 생성하면 `constructor`와 `init`을 통해 옵션이 반영되고 컴포넌트가 초기화됩니다.
+- `constructor` 에서는 내부 코어 컴포넌트 Viewport, Renderer, Camera, Control을 생성합니다.
+- `init` 에서는 각 컴포넌트의 초기화가 이루어집니다.
+
 ---
+

@@ -6,7 +6,7 @@
 <ul class="d-flex flex-items-start">
   <p>
     <li class="my-2" style="padding-left: 24px;">
-      <a class="Link--primary"
+      📖 <a class="Link--primary"
         data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}"
         href="/naver/egjs-flicking/wiki/@egjs-flicking-%EC%BD%94%EB%93%9C-%EA%B0%80%EC%9D%B4%EB%93%9C#프로젝트-개요">프로젝트
         개요</a>
@@ -33,7 +33,7 @@
   </p>
   <p>
     <li class="my-2" style="padding-left: 24px;">
-      <a class="Link--primary"
+      🛠️ <a class="Link--primary"
         data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}"
         href="/naver/egjs-flicking/wiki/@egjs-flicking-%EC%BD%94%EB%93%9C-%EA%B0%80%EC%9D%B4%EB%93%9C#프로젝트-구조">프로젝트
         구조</a>
@@ -41,7 +41,7 @@
   </p>
   <p>
     <li class="my-2" style="padding-left: 24px;">
-      <a class="Link--primary"
+      ⚙️ <a class="Link--primary"
         data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}"
         href="/naver/egjs-flicking/wiki/@egjs-flicking-%EC%BD%94%EB%93%9C-%EA%B0%80%EC%9D%B4%EB%93%9C#주요-클래스-및-메서드">주요
         클래스 및 메서드</a>
@@ -75,7 +75,7 @@
   </p>
   <p>
     <li class="my-2" style="padding-left: 24px;">
-      <a class="Link--primary"
+      🧩 <a class="Link--primary"
         data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}"
         href="/naver/egjs-flicking/wiki/@egjs-flicking-%EC%BD%94%EB%93%9C-%EA%B0%80%EC%9D%B4%EB%93%9C#flicking의-플러그인">Flicking의
         플러그인</a>
@@ -122,7 +122,7 @@
   </p>
   <p>
     <li class="my-2" style="padding-left: 24px;">
-      <a class="Link--primary"
+      📝 <a class="Link--primary"
         data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}"
         href="/naver/egjs-flicking/wiki/@egjs-flicking-%EC%BD%94%EB%93%9C-%EA%B0%80%EC%9D%B4%EB%93%9C#개발-및-유지보수-가이드">개발
         및 유지보수 가이드</a>
@@ -150,7 +150,7 @@
   </p>
   <p>
     <li class="my-2" style="padding-left: 36px;">
-      <a class="Link--primary"
+      🚀 <a class="Link--primary"
         data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}"
         href="/naver/egjs-flicking/wiki/@egjs-flicking-%EC%BD%94%EB%93%9C-%EA%B0%80%EC%9D%B4%EB%93%9C#여기서부터-시작해보세요">여기서부터
         시작해보세요</a>

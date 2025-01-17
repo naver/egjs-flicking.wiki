@@ -96,31 +96,31 @@ Camera 엘리먼트의 children 하나하나가 Panel로 설정됩니다.
 
 ## 주요 클래스 및 메서드
 
-### **Flicking**
+### [**Flicking**](https://github.com/naver/egjs-flicking/wiki/%EC%BD%94%EB%93%9C-%EA%B0%80%EC%9D%B4%EB%93%9C-%E2%80%90-Flicking)
 - 인스턴스 및 플러그인 초기화, 옵션 처리, 이벤트 바인딩을 담당합니다.
 - getter, setter, 메서드 등 주요 동작도 정의되어 있습니다.
 
 ---
 
-### **Camera**
+### [**Camera**](https://github.com/naver/egjs-flicking/wiki/%EC%BD%94%EB%93%9C-%EA%B0%80%EC%9D%B4%EB%93%9C-%E2%80%90-Camera)
 - Flicking 영역의 이동을 관리합니다.
 - Anchor와 관련된 로직도 Camera 클래스에 포함되어 있습니다.
 
 ---
 
-### **Panel**
+### [**Panel**](https://github.com/naver/egjs-flicking/wiki/%EC%BD%94%EB%93%9C-%EA%B0%80%EC%9D%B4%EB%93%9C-%E2%80%90-Panel)
 - 개별 Panel의 상태와 동작을 관리합니다.
 - Panel의 크기와 위치 등을 속성으로 가지고 있습니다.
 
 ---
 
-### **Control**
+### [**Control**](https://github.com/naver/egjs-flicking/wiki/%EC%BD%94%EB%93%9C-%EA%B0%80%EC%9D%B4%EB%93%9C-%E2%80%90-Control)
 - 사용자의 입력 이벤트를 통해 Camera의 이동을 제어합니다.
 - 또한, 현재 Camera의 위치를 변경하는 `moveTo` 등의 메서드들을 통한 이동을 제어합니다.
 
 ---
 
-### **Renderer**
+### [**Renderer**](https://github.com/naver/egjs-flicking/wiki/%EC%BD%94%EB%93%9C-%EA%B0%80%EC%9D%B4%EB%93%9C-%E2%80%90-Renderer)
 - Flicking 내부의 DOM을 관리합니다.
 - Panel의 추가, 제거 등의 동작이 발생하면 Renderer가 DOM을 갱신합니다.
 - React, Vue, Angular 등 타 프레임워크는 ExternalRenderer 클래스를 사용합니다.
